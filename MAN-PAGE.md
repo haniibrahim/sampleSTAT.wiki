@@ -6,7 +6,7 @@ sampleSTAT - Statistical analysis of univariate data
 
 `sampleSTAT [-hv] [-l CONFIDENCE_LEVEL]  [<DATASOURCE] [>RESULT]`
 
-# DESCRIPTION
+## DESCRIPTION
 
 sampleSTAT provides elementary tests for the evaluation of univariate measurement data that are typically recorded by scientists and engineers. These data have to be normally distributed.
 
@@ -23,7 +23,7 @@ The following tests will be performed:
 
 Find a description of the tests below.
 
-# OPTIONS
+## OPTIONS
        -l CONFIDENCE_LEVEL_(P), --level=CONFIDENCE_LEVEL_(P)
               Statistical confidence level P (95%, 99% or 99.9%):
               P=95    =>   confidence level: 95%
