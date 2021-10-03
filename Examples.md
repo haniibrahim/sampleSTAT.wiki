@@ -1,6 +1,6 @@
 `sampleSTAT -l 95 <mydata.dat`
 
-Read data from file mydata.dat in current directory and process it with a statistical confidence level of 95%. Results arr printed to the STDOUT (screen in general).
+Read data from file mydata.dat in current directory and process it with a statistical confidence level of 95%. Results are printed to the STDOUT (screen in general).
 
 ***
 
