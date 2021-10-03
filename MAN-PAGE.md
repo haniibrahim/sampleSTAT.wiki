@@ -53,6 +53,8 @@ Find a description of the tests below.
        sampleSTAT -v
        sampleSTAT -vh
 
+[examples](Examples)
+
 ## INPUT DATA
 
 Data can be committed via file (redirection to stdin), pipe or keyboard. The format of the data has to be 1-dimensional  comma-separated-value.  Committed   as  a row vector and the decimal separator has to be a point, e.g:
