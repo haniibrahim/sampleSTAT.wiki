@@ -123,7 +123,7 @@ The range of dispersion of the values is calculated as T = s * t. t is the stude
 
 This parameter tells how secure the mean is. It indicates the stray area of the mean and not of the raw values as T does. The mean will stray with a probability of P% around the mean.
 
-##AUTHOR
+## AUTHOR
 
 sampleSTAT was written by Hani Ibrahim.
 
