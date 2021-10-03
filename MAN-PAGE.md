@@ -53,7 +53,7 @@ Find a description of the tests below.
        sampleSTAT -v
        sampleSTAT -vh
 
-[examples](Examples)
+Explanations for [examples](Examples)
 
 ## INPUT DATA
 
