@@ -76,7 +76,7 @@ Print the results of the perfomed calculations in a table to stdout, e.g.:
         Minimum                     :    9.9979999999999993
         Maximum                     :    10.002000000000001
 
-### INTERPRETATION
+### Interpretation
 
 Write as a result:
 
